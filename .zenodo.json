@@ -3,7 +3,7 @@
   "upload_type": "publication",
   "publication_type": "preprint",
   "creators": [
-    {"name": "Plummer, Dylan", "affiliation": "Case Western Reserve University School of Medicine, Cleveland, Ohio, USA"},
+    {"name": "Plummer, Dylan", "affiliation": "Case Western Reserve University School of Medicine, Cleveland, Ohio, USA", "orcid": "0000-0002-8901-5369"},
     {"name": "Kovaľ, Anton", "affiliation": "VÚB banka, Bratislava, Slovakia", "orcid": "0009-0009-3182-6626"}
   ],
   "license": "cc-by-4.0"
